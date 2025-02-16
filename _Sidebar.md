@@ -1,5 +1,5 @@
 # Общие сведения  
-- [Главная страница (README.md)](https://github.com/idol696/starbank/README.md)
+- [Описание и установка](Home)
 - [API](API)
 - [Визуальное управление](Visual)
 - [Диаграмма компонентов приложения](Class-diagram)  
