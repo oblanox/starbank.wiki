@@ -1,5 +1,5 @@
 # Общие сведения  
-- [Описание и установка]((https://raw.githubusercontent.com/idol696/starbank/README.md)) 
+- [Описание и установка](https://raw.githubusercontent.com/idol696/starbank/README.md) 
 - [API](API)
 - [Визуальное управление](Visual)
 - [Диаграмма компонентов приложения](Class-diagram)  
