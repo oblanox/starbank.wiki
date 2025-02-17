@@ -52,6 +52,38 @@ void testCheckRulesForUser_ShouldReturnTrueWhenAllRulesMatch() {
 
 ---
 
+### 📌 `TelegramBotTest`
+**Описание:**
+- Проверяет обработку команд Telegram бота.
+- Проверяет вызовы обработчиков команд (`BotHandler`).
+- Использует **Mockito** для заглушки зависимостей `BotService`.
+
+**Ключевые тесты:**
+```java
+@Test
+void testHandleStartCommand_ShouldSendWelcomeMessage() {
+    long chatId = 12345L;
+    
+    startMessageHandler.handleMessage(chatId, "/start");
+    
+    verify(botService, times(1)).sendMessage(eq(chatId), contains("Привет! Я бот, который выдает рекомендации"));
+}
+```
+
+```java
+@Test
+void testHandleRecommendCommand_ShouldReturnRecommendation() {
+    long chatId = 12345L;
+    when(botService.getBotRecommendationByUsername(anyString())).thenReturn("Рекомендация найдена");
+    
+    recommendationMessageHandler.handleMessage(chatId, "/recommend TestUser");
+    
+    verify(botService, times(1)).sendMessage(eq(chatId), contains("Рекомендация найдена"));
+}
+```
+
+---
+
 ## 🔹 Интеграционные тесты
 ### 📌 `RecommendationControllerTest`
 **Описание:**
@@ -122,5 +154,4 @@ mvn test -Dlog.level=DEBUG
 - **Интеграционные тесты** тестируют REST API и базу данных.
 - **Swagger UI** можно использовать для ручного тестирования API.
 - **JUnit 5 и Mockito** обеспечивают гибкость тестирования.
-
-
+- **Тестирование Telegram Bot** покрывает обработку команд и взаимодействие с `BotService`.
