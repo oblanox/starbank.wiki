@@ -6,10 +6,10 @@
 ## 📌 Содержание: Подробное описание классов и методов
 - [**Контроллеры**](https://github.com/idol696/starbank/wiki/Architect#1-%D0%BA%D0%BE%D0%BD%D1%82%D1%80%D0%BE%D0%BB%D0%BB%D0%B5%D1%80%D1%8B-controller
 ) управляют запросами пользователей.
-- **Сервисы** реализуют бизнес-логику.
-- **Обработчики правил** проверяют условия рекомендаций.
-- **Репозитории** управляют данными в БД.
-- **Модели** описывают структуру данных.
+- [**Сервисы**](https://github.com/idol696/starbank/wiki/Architect#2-%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%81%D1%8B-service) реализуют бизнес-логику.
+- [**Обработчики правил**](https://github.com/idol696/starbank/wiki/Architect#3-%D0%BE%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B8-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB-servicerulehandlers) проверяют условия рекомендаций.
+- [**Репозитории**](https://github.com/idol696/starbank/wiki/Architect#4-%D1%80%D0%B5%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8-repository) управляют данными в БД.
+- [**Модели**](https://github.com/idol696/starbank/wiki/Architect#5-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D0%B8-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85-model) описывают структуру данных.
 
 ## 🔹 Основные компоненты проекта
 
