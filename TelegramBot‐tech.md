@@ -45,7 +45,7 @@ public void handleTelegramMessageEvent(TelegramMessageEvent event);
 ---
 
 ### 📌 `BotService`
-**Файл:** `[BotService.java]`
+**Файл:** `BotService.java`
 
 **Описание:**
 - Интерфейс для взаимодействия с Telegram Bot.
