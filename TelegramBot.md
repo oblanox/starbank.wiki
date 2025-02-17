@@ -4,7 +4,7 @@
 Для работы **StarBank Telegram Bot** сначала нужно создать бота в Telegram.
 
 ### 📌 Шаги:
-1. Откройте Telegram и найдите бота [[BotFather](https://t.me/BotFather)](https://t.me/BotFather).
+1. Откройте Telegram и найдите бота [BotFather](https://t.me/BotFather)
 2. Отправьте команду `/newbot`.
 3. Введите **имя бота** (отображаемое название).
 4. Введите **юзернейм бота** (должен заканчиваться на `bot`, например `StarBankBot`).
