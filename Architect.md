@@ -28,7 +28,7 @@
 - **`RecommendationService`** - Интерфейс для работы с рекомендациями.
 - **`RecommendationServiceImpl`** - Реализация сервиса рекомендаций, проверяет правила и подбирает продукты.
 
-[Подробное описание классов и методов RecommendationService](RecommendationService)
+[Подробное описание классов и методов RecommendationService](Recommendation-Service)
 
 - **`RuleService`** - Интерфейс управления правилами.
 - **`RuleServiceImpl`** - Реализует динамическую логику проверки правил и их хранения.
