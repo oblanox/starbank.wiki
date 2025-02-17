@@ -78,7 +78,7 @@
 - **`TelegramBotServiceImpl`** - Реализация логики работы бота.
 - **Обработчики команд:** `/start`, `/help`, `/recommend`.
 
-[Подробное описание Telegram Bot](TelegramBot-tech)
+[Подробное описание Telegram Bot](TelegramBot‐tech)
 
 ### **7. Конфигурация и интеграция**
 - **`application.properties`** - Основные настройки сервиса (БД, кэширование, Telegram Bot).
