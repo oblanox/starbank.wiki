@@ -1,7 +1,8 @@
 ```markdown
 # 📌 Настройки проекта StarBank (application.properties)
 
-Файл `application.properties` содержит основные настройки сервиса **StarBank**. Здесь определены параметры подключения к базам данных, кеширование, логирование и интеграция с Telegram Bot.
+Файл `application.properties` содержит основные настройки сервиса **StarBank**. 
+Здесь определены параметры подключения к базам данных, кеширование, логирование и интеграция с Telegram Bot.
 
 ## 🔹 Основные настройки
 ```properties
@@ -48,7 +49,7 @@ spring.datasource.driver-class-name=org.postgresql.Driver
   ```
 - **Через аргументы командной строки**
   ```sh
-  java -jar app.jar --postgres-url=jdbc:postgresql://localhost:5432/starbank --postgres-login=postgres --postgres-passwd=mysecretpassword
+  java -jar starbank.jar --postgres-url=jdbc:postgresql://localhost:5432/starbank --postgres-login=postgres --postgres-passwd=mysecretpassword
   ```
 
 ---
