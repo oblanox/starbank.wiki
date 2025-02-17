@@ -1,4 +1,3 @@
-```markdown
 # 📌 Настройки проекта StarBank (application.properties)
 
 Файл `application.properties` содержит основные настройки сервиса **StarBank**. 
