@@ -3,6 +3,13 @@
 ## 🔹 Общая концепция
 Бот Telegram интегрирован с системой **StarBank** и позволяет пользователям получать персонализированные банковские рекомендации. 
 
+## Содержание
+- **TelegramBot** – основной обработчик сообщений.
+- **BotService** – сервис отправки сообщений и работы с API рекомендаций.
+- **Обработчики (`BotHandler`)** отвечают за обработку команд.
+- **API интеграция** позволяет получать рекомендации пользователей.
+
+
 Бот реализует обработку команд и взаимодействие с системой рекомендаций через API. Основные функции:
 - Обработка команд `/start`, `/help`, `/recommend`.
 - Взаимодействие с сервисом рекомендаций.
@@ -11,6 +18,7 @@
 ## 🔹 Основные компоненты
 ### 📌 `TelegramBot`
 **Файл:** `TelegramBot.java`
+
 **Описание:**
 - Основной обработчик сообщений Telegram.
 - Направляет команды соответствующим обработчикам (`BotHandler`).
@@ -38,6 +46,7 @@ public void handleTelegramMessageEvent(TelegramMessageEvent event);
 
 ### 📌 `BotService`
 **Файл:** `[BotService.java]`
+
 **Описание:**
 - Интерфейс для взаимодействия с Telegram Bot.
 
@@ -61,6 +70,7 @@ List<String> giveMessageArguments(String messageText);
 
 ### 📌 `TelegramBotServiceImpl`
 **Файл:** `TelegramBotServiceImpl.java`
+
 **Описание:**
 - Реализация сервиса бота.
 - Получает рекомендации через `RecommendationService`.
@@ -83,6 +93,7 @@ public void sendMessage(long chatId, String text);
 ## 🔹 Обработчики команд
 ### 📌 `BotHandler`
 **Файл:** `BotHandler.java`
+
 **Описание:**
 - Интерфейс для обработчиков команд.
 
@@ -107,6 +118,7 @@ String getCommand();
 
 ### 📌 `RecommendationMessageHandler`
 **Файл:** `RecommendationMessageHandler.java`
+
 **Описание:**
 - Обрабатывает команду `/recommend`.
 - Запрашивает рекомендации для пользователя и отправляет их в чат.
@@ -124,6 +136,7 @@ public void handleMessage(long chatId, String messageText);
 
 ### 📌 `StartMessageHandler`
 **Файл:** `StartMessageHandler.java`
+
 **Описание:**
 - Обрабатывает команду `/start`.
 - Отправляет приветственное сообщение.
@@ -139,6 +152,7 @@ public void handleMessage(long chatId, String messageText);
 
 ### 📌 `HelpMessageHandler`
 **Файл:** `HelpMessageHandler.java`
+
 **Описание:**
 - Обрабатывает команду `/help`.
 - Отправляет справку по командам.
@@ -150,13 +164,3 @@ public void handleMessage(long chatId, String messageText) throws TelegramApiExc
 ```
 - Отправляет справку по доступным командам (`/start`, `/help`, `/recommend`).
 
----
-
-## 📌 Итог
-- **TelegramBot** – основной обработчик сообщений.
-- **BotService** – сервис отправки сообщений и работы с API рекомендаций.
-- **Обработчики (`BotHandler`)** отвечают за обработку команд.
-- **API интеграция** позволяет получать рекомендации пользователей.
-
-Этот документ поможет программистам быстро разобраться в коде Telegram Bot. 🚀
-```
