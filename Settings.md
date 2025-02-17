@@ -1,4 +1,4 @@
-# 📌 Настройки проекта StarBank (application.properties)
+# 📌 Настройки проекта StarBank (application.properties, Maven pom.xml)
 
 Файл `application.properties` содержит основные настройки сервиса **StarBank**. 
 Здесь определены параметры подключения к базам данных, кеширование, логирование и интеграция с Telegram Bot.
