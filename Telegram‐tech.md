@@ -10,7 +10,7 @@
 
 ## 🔹 Основные компоненты
 ### 📌 `TelegramBot`
-**Файл:** [`TelegramBot.java`](./src/main/java/com/skypro/starbank/bots/TelegramBot.java)
+**Файл:** `TelegramBot.java`
 **Описание:**
 - Основной обработчик сообщений Telegram.
 - Направляет команды соответствующим обработчикам (`BotHandler`).
@@ -37,7 +37,7 @@ public void handleTelegramMessageEvent(TelegramMessageEvent event);
 ---
 
 ### 📌 `BotService`
-**Файл:** [`[BotService.java](https://chatgpt.com/g/g-p-6785a1bda8608191bcdd0bbe14b49551-bank-star/c/src/main/java/com/skypro/starbank/service/BotService.java)`](./src/main/java/com/skypro/starbank/service/BotService.java)
+**Файл:** `[BotService.java]`
 **Описание:**
 - Интерфейс для взаимодействия с Telegram Bot.
 
@@ -60,7 +60,7 @@ List<String> giveMessageArguments(String messageText);
 ---
 
 ### 📌 `TelegramBotServiceImpl`
-**Файл:** [`[TelegramBotServiceImpl.java](https://chatgpt.com/g/g-p-6785a1bda8608191bcdd0bbe14b49551-bank-star/c/src/main/java/com/skypro/starbank/service/TelegramBotServiceImpl.java)`](./src/main/java/com/skypro/starbank/service/TelegramBotServiceImpl.java)
+**Файл:** `TelegramBotServiceImpl.java`
 **Описание:**
 - Реализация сервиса бота.
 - Получает рекомендации через `RecommendationService`.
@@ -82,7 +82,7 @@ public void sendMessage(long chatId, String text);
 
 ## 🔹 Обработчики команд
 ### 📌 `BotHandler`
-**Файл:** [`[BotHandler.java](https://chatgpt.com/g/g-p-6785a1bda8608191bcdd0bbe14b49551-bank-star/c/src/main/java/com/skypro/starbank/service/bothandlers/BotHandler.java)`](./src/main/java/com/skypro/starbank/service/bothandlers/BotHandler.java)
+**Файл:** `BotHandler.java`
 **Описание:**
 - Интерфейс для обработчиков команд.
 
@@ -106,7 +106,7 @@ String getCommand();
 ---
 
 ### 📌 `RecommendationMessageHandler`
-**Файл:** [`[RecommendationMessageHandler.java](https://chatgpt.com/g/g-p-6785a1bda8608191bcdd0bbe14b49551-bank-star/c/src/main/java/com/skypro/starbank/service/bothandlers/telegram/RecommendationMessageHandler.java)`](./src/main/java/com/skypro/starbank/service/bothandlers/telegram/RecommendationMessageHandler.java)
+**Файл:** `RecommendationMessageHandler.java`
 **Описание:**
 - Обрабатывает команду `/recommend`.
 - Запрашивает рекомендации для пользователя и отправляет их в чат.
@@ -123,7 +123,7 @@ public void handleMessage(long chatId, String messageText);
 ---
 
 ### 📌 `StartMessageHandler`
-**Файл:** [`[StartMessageHandler.java](https://chatgpt.com/g/g-p-6785a1bda8608191bcdd0bbe14b49551-bank-star/c/src/main/java/com/skypro/starbank/service/bothandlers/telegram/StartMessageHandler.java)`](./src/main/java/com/skypro/starbank/service/bothandlers/telegram/StartMessageHandler.java)
+**Файл:** `StartMessageHandler.java`
 **Описание:**
 - Обрабатывает команду `/start`.
 - Отправляет приветственное сообщение.
@@ -138,7 +138,7 @@ public void handleMessage(long chatId, String messageText);
 ---
 
 ### 📌 `HelpMessageHandler`
-**Файл:** [`[HelpMessageHandler.java](https://chatgpt.com/g/g-p-6785a1bda8608191bcdd0bbe14b49551-bank-star/c/src/main/java/com/skypro/starbank/service/bothandlers/telegram/HelpMessageHandler.java)`](./src/main/java/com/skypro/starbank/service/bothandlers/telegram/HelpMessageHandler.java)
+**Файл:** `HelpMessageHandler.java`
 **Описание:**
 - Обрабатывает команду `/help`.
 - Отправляет справку по командам.
