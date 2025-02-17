@@ -108,11 +108,65 @@ telegram.bot.default-command=${telegram-default-command:help}
 
 ---
 
-## 📌 Итог
-- **H2** используется для хранения транзакций.
-- **PostgreSQL** хранит динамические правила и статистику.
-- **Liquibase** автоматически применяет миграции.
-- **Caffeine Cache** ускоряет повторяющиеся запросы.
-- **Логирование на уровне DEBUG** помогает отслеживать работу системы.
-- **Telegram Bot** интегрирован в сервис.
-- **Переменные можно задать через VM options, переменные окружения или командную строку**.
+## 📌 Дополнения для Maven (pom.xml)
+
+Файл `pom.xml` содержит зависимости и плагины, необходимые для работы проекта.
+
+### 🔹 Основные зависимости
+```xml
+<dependencies>
+    <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-web</artifactId>
+    </dependency>
+    <dependency>
+        <groupId>com.h2database</groupId>
+        <artifactId>h2</artifactId>
+        <version>2.2.224</version>
+    </dependency>
+    <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-data-jpa</artifactId>
+    </dependency>
+    <dependency>
+        <groupId>org.postgresql</groupId>
+        <artifactId>postgresql</artifactId>
+    </dependency>
+    <dependency>
+        <groupId>org.liquibase</groupId>
+        <artifactId>liquibase-core</artifactId>
+    </dependency>
+    <dependency>
+        <groupId>com.github.ben-manes.caffeine</groupId>
+        <artifactId>caffeine</artifactId>
+        <version>3.1.8</version>
+    </dependency>
+    <dependency>
+        <groupId>org.telegram</groupId>
+        <artifactId>telegrambots</artifactId>
+        <version>6.9.7.1</version>
+    </dependency>
+</dependencies>
+```
+
+### 🔹 Плагины сборки
+```xml
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-maven-plugin</artifactId>
+            <executions>
+                <execution>
+                    <goals>
+                        <goal>build-info</goal>
+                    </goals>
+                </execution>
+            </executions>
+        </plugin>
+    </plugins>
+</build>
+```
+
+Теперь `pom.xml` полностью готов для работы с **Spring Boot, PostgreSQL, H2, Liquibase, Caffeine Cache и Telegram API**.
+
