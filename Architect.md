@@ -44,7 +44,7 @@
 - **`TransactionSumCompareHandler`** - Сравнивает сумму транзакций с указанным значением.
 - **`TransactionSumCompareDepositWithdrawHandler`** - Сравнивает суммы пополнений и расходов.
 
-[Подробное описание классов и методов Обработчиков RuleHandlers]https://github.com/idol696/starbank/wiki/RuleService#rulehandlerjava
+[Подробное описание классов и методов Обработчиков RuleHandlers](https://github.com/idol696/starbank/wiki/RuleService#rulehandlerjava)
 
 ### **4. Репозитории (`repository/`)**
 Отвечают за работу с базой данных.
